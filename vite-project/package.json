@@ -1,4 +1,4 @@
-{
+ {
   "name": "vite-project",
   "version": "0.0.0",
   "private": true,
@@ -6,9 +6,14 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "sass": "sass --watch --no-source-map src/sass/styles.scss src/css/styles.css",
+    
+    "dev:all2": "concurrently --names dev,build,sass --prefix-colors magenta,blue,green \"npm run dev\" \"vite build --watch\" \"npm run sass\""
   },
   "devDependencies": {
+    "concurrently": "^10.1.0",
+    "sass": "^1.109.0",
     "vite": "^8.4.3"
   }
 }

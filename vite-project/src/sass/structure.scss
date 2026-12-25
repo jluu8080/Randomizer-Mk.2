@@ -1,0 +1,55 @@
+* {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+}
+html, body {
+ height: 100%
+}
+h1, h2, h3, h4, h5, h6, p {
+ margin-bottom: 16px
+}
+
+#app
+{
+    width: 100%;
+    height: 100%;
+}
+
+.tab
+{
+    margin-left: 10px;
+}
+
+.emoji
+{
+    font-size: 16px;
+}
+
+.rightTxt,
+.wrongTxt
+{
+    font-size: 21px;
+}
+
+.rightTxt
+{
+    color: green;
+    font-weight: bold;
+}
+
+.wrongTxt
+{
+    color:red;
+    font-weight: bold;
+}
+
+//Might make this universal later
+// .checkBtn
+// {
+//     width: 100px;
+//     height: 40px;
+
+//     border-radius: 10px;
+//     border-color: 1px solid black;
+// }

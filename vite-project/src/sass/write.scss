@@ -1,0 +1,77 @@
+.writePage
+{
+    background-color: lightblue;
+
+    display:flex;
+    flex-direction: column;
+    gap: 16px;
+
+
+    padding-left: 15px;
+
+    margin-top: 25px;
+    margin-left: 50px;
+
+
+    h1
+    {
+
+    }
+
+    p
+    {
+        margin: 0;
+        font-size: 21px;
+    }
+
+    .questionHeader,
+    .answerHeader
+    {
+        font-size: 28px;
+        font-weight: bold;
+    }
+
+    .questionContainer
+    {
+        display:flex;
+        flex-direction: column;
+        background-color: lightcoral;
+
+        h1
+        {
+
+        }
+
+        .questionHeader
+        {
+            margin-bottom: 10px;
+        }
+
+        .question
+        {
+            width: 100ch;
+            line-height: 1.5;
+        }
+    }
+
+    .checkBtn
+    {
+        width: 100px;
+        height: 40px;
+
+        border-radius: 10px;
+        border-color: 1px solid black;
+    }
+
+    .answerContainer
+    {
+        display:none;
+        flex-direction: column;
+        background-color: lightgoldenrodyellow;
+
+        .answerHeader
+        {
+            margin-bottom: 10px;
+        }
+    }
+}

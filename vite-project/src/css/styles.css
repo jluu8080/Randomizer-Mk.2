@@ -1,0 +1,184 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+h1, h2, h3, h4, h5, h6, p {
+  margin-bottom: 16px;
+}
+
+#app {
+  width: 100%;
+  height: 100%;
+}
+
+.tab {
+  margin-left: 10px;
+}
+
+.emoji {
+  font-size: 16px;
+}
+
+.rightTxt,
+.wrongTxt {
+  font-size: 21px;
+}
+
+.rightTxt {
+  color: green;
+  font-weight: bold;
+}
+
+.wrongTxt {
+  color: red;
+  font-weight: bold;
+}
+
+.home {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+}
+.home a {
+  width: 300px;
+  height: 50px;
+  font-size: 18px;
+  border-color: 1px solid black;
+  border-radius: 15px;
+}
+
+.writePage {
+  background-color: lightblue;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-left: 15px;
+  margin-top: 25px;
+  margin-left: 50px;
+}
+.writePage p {
+  margin: 0;
+  font-size: 21px;
+}
+.writePage .questionHeader,
+.writePage .answerHeader {
+  font-size: 28px;
+  font-weight: bold;
+}
+.writePage .questionContainer {
+  display: flex;
+  flex-direction: column;
+  background-color: lightcoral;
+}
+.writePage .questionContainer .questionHeader {
+  margin-bottom: 10px;
+}
+.writePage .questionContainer .question {
+  width: 100ch;
+  line-height: 1.5;
+}
+.writePage .checkBtn {
+  width: 100px;
+  height: 40px;
+  border-radius: 10px;
+  border-color: 1px solid black;
+}
+.writePage .answerContainer {
+  display: none;
+  flex-direction: column;
+  background-color: lightgoldenrodyellow;
+}
+.writePage .answerContainer .answerHeader {
+  margin-bottom: 10px;
+}
+
+.randomPage {
+  background-color: lightblue;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-left: 15px;
+  margin-top: 25px;
+  margin-left: 50px;
+}
+.randomPage p {
+  margin: 0;
+  font-size: 21px;
+}
+.randomPage .questionHeader,
+.randomPage .choiceHeader {
+  font-size: 28px;
+  font-weight: bold;
+}
+.randomPage .questionContainer {
+  display: flex;
+  flex-direction: column;
+  background-color: lightcoral;
+}
+.randomPage .questionContainer .questionHeader {
+  margin-bottom: 10px;
+}
+.randomPage .questionContainer .question {
+  width: 100ch;
+  line-height: 1.5;
+}
+.randomPage .nextBtn,
+.randomPage .checkBtn {
+  width: 100px;
+  height: 40px;
+  border-radius: 10px;
+  border-color: 1px solid black;
+}
+.randomPage .choicesContainer {
+  display: flex;
+  flex-direction: column;
+  background-color: lightgoldenrodyellow;
+  gap: 15px;
+}
+.randomPage .choicesContainer .choiceHeader {
+  margin-bottom: 10px;
+}
+.randomPage .choicesContainer .choicesList {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-left: 15px;
+}
+.randomPage .choicesContainer .choicesList button {
+  width: 200px;
+  min-height: 40px;
+  font-size: 21px;
+  text-align: left;
+  padding: 0px;
+  border-color: transparent;
+  background-color: transparent;
+}
+.randomPage .choicesContainer .choicesList button:hover {
+  color: lightcoral;
+  font-size: 24px;
+}
+.randomPage .choicesContainer .choicesList button:focus {
+  color: blue;
+}
+.randomPage .choicesContainer .checkBtn {
+  margin-left: 15px;
+}
+.randomPage .answerContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.randomPage .answerContainer .answerHeader {
+  font-size: 24px;
+  font-weight: bold;
+}

@@ -1,0 +1,133 @@
+.randomPage
+{
+    background-color: lightblue;
+
+    display:flex;
+    flex-direction: column;
+    gap: 16px;
+
+
+    padding-left: 15px;
+
+    margin-top: 25px;
+    margin-left: 50px;
+
+
+    h1
+    {
+
+    }
+
+    p
+    {
+        margin: 0;
+        font-size: 21px;
+    }
+
+    .questionHeader,
+    .choiceHeader
+    {
+        font-size: 28px;
+        font-weight: bold;
+    }
+
+    .questionContainer
+    {
+        display:flex;
+        flex-direction: column;
+        background-color: lightcoral;
+
+        h1
+        {
+
+        }
+
+        .questionHeader
+        {
+            margin-bottom: 10px;
+        }
+
+        .question
+        {
+            width: 100ch;
+            line-height: 1.5;
+        }
+    }
+
+    .nextBtn,
+    .checkBtn
+    {
+        width: 100px;
+        height: 40px;
+
+        border-radius: 10px;
+        border-color: 1px solid black;
+    }
+
+    .choicesContainer
+    {
+        display:flex;
+        flex-direction: column;
+        background-color: lightgoldenrodyellow;
+
+        gap: 15px;
+
+        .choiceHeader
+        {
+            margin-bottom: 10px;
+        }
+
+        .choicesList
+        {
+            display:flex;
+            flex-direction: column;
+            gap: 20px;
+
+            padding-left: 15px;
+
+            button
+            {
+
+                width: 200px;
+                min-height: 40px;
+
+                font-size: 21px;
+                text-align:left;
+                
+                padding: 0px;
+
+                border-color: transparent;
+                background-color: transparent;
+            }
+
+            button:hover
+            {
+                color:lightcoral;
+                font-size: 24px;
+            }
+
+            button:focus
+            {
+                color: blue;
+            }
+        }
+
+        .checkBtn
+        {
+            margin-left: 15px;
+        }
+    }
+
+    .answerContainer
+    {
+        display:flex; //Switch to none later
+        flex-direction: column;
+        gap: 15px;
+
+        .answerHeader
+        {
+            font-size: 24px;
+            font-weight: bold;
+        }
+    }
+}
